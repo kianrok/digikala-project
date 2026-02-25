@@ -9,120 +9,496 @@
 </head>
 
 <body>
-<svg class="hidden">
-  <symbol id="digi-mag" clip-path="url(#clip0_1994_324)">
-<path d="M98.9636 0.619148C98.076 -0.268184 96.5926 -0.186456 95.8334 0.805955C86.7464 12.6915 71.691 20.479 54.65 20.479C37.609 20.479 22.5535 12.7032 13.4665 0.805955C12.7074 -0.198132 11.224 -0.268184 10.3363 0.619148L1.02742 9.91279C-0.234013 11.1737 -0.362493 13.2053 0.782141 14.5946C13.5717 30.1113 32.937 40.0004 54.6033 40.012H54.6383H54.6733C76.3513 40.012 95.7166 30.1113 108.494 14.5946C109.639 13.2169 109.511 11.1854 108.249 9.91279L98.952 0.619148H98.9636Z" fill="#424750"/>
-<path d="M171.169 0.0234375H161.019C160.669 0.0234375 160.33 0.163543 160.085 0.408726L157.153 3.32758C155.097 1.28438 152.271 0.0234375 149.141 0.0234375H142.74C142.39 0.0234375 142.051 0.163543 141.806 0.408726L138.932 3.26921C138.687 3.51439 138.547 3.85298 138.547 4.20324V1.38946C138.547 0.642235 137.928 0.0234375 137.18 0.0234375H132.602C131.843 0.0234375 131.235 0.63056 131.235 1.38946V27.7876C131.235 28.5231 131.831 29.1186 132.567 29.1186H137.204C137.94 29.1186 138.535 28.5231 138.535 27.7876V7.29723H150.998C152.189 7.29723 153.159 8.26629 153.159 9.4455V27.7876C153.159 28.5231 153.754 29.1186 154.49 29.1186H159.127C159.863 29.1186 160.459 28.5231 160.459 27.7876V11.2902C160.459 9.87749 160.202 8.53482 159.723 7.28555H172.921C174.112 7.28555 175.082 8.25461 175.082 9.43383V27.7759C175.082 28.5115 175.677 29.1069 176.413 29.1069H181.05C181.786 29.1069 182.382 28.5115 182.382 27.7759V11.1851C182.405 5.03219 177.383 0.0234375 171.169 0.0234375Z" fill="#424750"/>
-<path d="M213.743 0H196.935C190.897 0 186.003 4.892 186.003 10.9282V18.237C186.003 24.2732 190.897 29.1652 196.935 29.1652H203.885C204.13 29.1652 204.364 29.0718 204.527 28.8967L207.891 25.5342V27.7291C207.891 28.5231 208.545 29.1769 209.339 29.1769H213.731C214.525 29.1769 215.179 28.5347 215.179 27.7291V1.44775C215.179 0.653824 214.525 0 213.731 0H213.743ZM207.879 21.8681H195.475C194.272 21.8681 193.291 20.8873 193.291 19.6848V9.46877C193.291 8.2662 194.272 7.28546 195.475 7.28546H207.879V21.8681Z" fill="#424750"/>
-<path d="M246.563 0.0233942H242.183C241.389 0.0233942 240.735 0.665543 240.735 1.45947V3.6311L237.383 0.280254C237.208 0.105122 236.986 0.0117188 236.741 0.0117188H229.814C223.799 0.0117188 218.929 4.88037 218.929 10.8932V18.1787C218.929 24.1798 223.799 29.0602 229.814 29.0602H240.7V30.4729C240.7 31.6755 239.731 32.7146 238.528 32.7146H223.974C223.192 32.7146 222.561 33.3451 222.561 34.1273V35.9136C222.561 36.2055 222.678 36.4857 222.888 36.6959L225.878 39.6615C226.089 39.8716 226.357 39.9767 226.649 39.9767H237.079C243.094 39.9767 247.965 35.038 247.965 29.0251L248 1.45947C248 0.665543 247.358 0.0233942 246.563 0.0233942ZM240.712 21.8097H228.378C227.175 21.8097 226.205 20.8407 226.205 19.6381V9.46881C226.205 8.26624 227.175 7.29718 228.378 7.29718H240.723V21.8097H240.712Z" fill="#424750"/>
-<defs>
-<clipPath id="clip0_1994_324">
-<rect width="248" height="40" fill="white"/>
-</clipPath>
-</defs>
-</symbol>
+  <svg class="hidden">
+    <symbol id="digi-mag" clip-path="url(#clip0_1994_324)">
+      <path
+        d="M98.9636 0.619148C98.076 -0.268184 96.5926 -0.186456 95.8334 0.805955C86.7464 12.6915 71.691 20.479 54.65 20.479C37.609 20.479 22.5535 12.7032 13.4665 0.805955C12.7074 -0.198132 11.224 -0.268184 10.3363 0.619148L1.02742 9.91279C-0.234013 11.1737 -0.362493 13.2053 0.782141 14.5946C13.5717 30.1113 32.937 40.0004 54.6033 40.012H54.6383H54.6733C76.3513 40.012 95.7166 30.1113 108.494 14.5946C109.639 13.2169 109.511 11.1854 108.249 9.91279L98.952 0.619148H98.9636Z"
+        fill="#424750" />
+      <path
+        d="M171.169 0.0234375H161.019C160.669 0.0234375 160.33 0.163543 160.085 0.408726L157.153 3.32758C155.097 1.28438 152.271 0.0234375 149.141 0.0234375H142.74C142.39 0.0234375 142.051 0.163543 141.806 0.408726L138.932 3.26921C138.687 3.51439 138.547 3.85298 138.547 4.20324V1.38946C138.547 0.642235 137.928 0.0234375 137.18 0.0234375H132.602C131.843 0.0234375 131.235 0.63056 131.235 1.38946V27.7876C131.235 28.5231 131.831 29.1186 132.567 29.1186H137.204C137.94 29.1186 138.535 28.5231 138.535 27.7876V7.29723H150.998C152.189 7.29723 153.159 8.26629 153.159 9.4455V27.7876C153.159 28.5231 153.754 29.1186 154.49 29.1186H159.127C159.863 29.1186 160.459 28.5231 160.459 27.7876V11.2902C160.459 9.87749 160.202 8.53482 159.723 7.28555H172.921C174.112 7.28555 175.082 8.25461 175.082 9.43383V27.7759C175.082 28.5115 175.677 29.1069 176.413 29.1069H181.05C181.786 29.1069 182.382 28.5115 182.382 27.7759V11.1851C182.405 5.03219 177.383 0.0234375 171.169 0.0234375Z"
+        fill="#424750" />
+      <path
+        d="M213.743 0H196.935C190.897 0 186.003 4.892 186.003 10.9282V18.237C186.003 24.2732 190.897 29.1652 196.935 29.1652H203.885C204.13 29.1652 204.364 29.0718 204.527 28.8967L207.891 25.5342V27.7291C207.891 28.5231 208.545 29.1769 209.339 29.1769H213.731C214.525 29.1769 215.179 28.5347 215.179 27.7291V1.44775C215.179 0.653824 214.525 0 213.731 0H213.743ZM207.879 21.8681H195.475C194.272 21.8681 193.291 20.8873 193.291 19.6848V9.46877C193.291 8.2662 194.272 7.28546 195.475 7.28546H207.879V21.8681Z"
+        fill="#424750" />
+      <path
+        d="M246.563 0.0233942H242.183C241.389 0.0233942 240.735 0.665543 240.735 1.45947V3.6311L237.383 0.280254C237.208 0.105122 236.986 0.0117188 236.741 0.0117188H229.814C223.799 0.0117188 218.929 4.88037 218.929 10.8932V18.1787C218.929 24.1798 223.799 29.0602 229.814 29.0602H240.7V30.4729C240.7 31.6755 239.731 32.7146 238.528 32.7146H223.974C223.192 32.7146 222.561 33.3451 222.561 34.1273V35.9136C222.561 36.2055 222.678 36.4857 222.888 36.6959L225.878 39.6615C226.089 39.8716 226.357 39.9767 226.649 39.9767H237.079C243.094 39.9767 247.965 35.038 247.965 29.0251L248 1.45947C248 0.665543 247.358 0.0233942 246.563 0.0233942ZM240.712 21.8097H228.378C227.175 21.8097 226.205 20.8407 226.205 19.6381V9.46881C226.205 8.26624 227.175 7.29718 228.378 7.29718H240.723V21.8097H240.712Z"
+        fill="#424750" />
+      <defs>
+        <clipPath id="clip0_1994_324">
+          <rect width="248" height="40" fill="white" />
+        </clipPath>
+      </defs>
+    </symbol>
 
-<symbol id="search">
-  <path d="M15 15L21 21" stroke="#323232" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="#323232" stroke-width="2"/>
-</symbol>
-</svg>
+    <symbol id="search">
+      <path d="M15 15L21 21" stroke="#323232" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path
+        d="M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"
+        stroke="#323232" stroke-width="2" />
+    </symbol>
+
+    <symbol id="clock">
+      <path fill-rule="evenodd" clip-rule="evenodd"
+        d="M12 2.75C6.89137 2.75 2.75 6.89137 2.75 12C2.75 17.1086 6.89137 21.25 12 21.25C17.1086 21.25 21.25 17.1086 21.25 12C21.25 6.89137 17.1086 2.75 12 2.75ZM1.25 12C1.25 6.06294 6.06294 1.25 12 1.25C17.9371 1.25 22.75 6.06294 22.75 12C22.75 17.9371 17.9371 22.75 12 22.75C6.06294 22.75 1.25 17.9371 1.25 12ZM12 7.25C12.4142 7.25 12.75 7.58579 12.75 8V11.6893L15.0303 13.9697C15.3232 14.2626 15.3232 14.7374 15.0303 15.0303C14.7374 15.3232 14.2626 15.3232 13.9697 15.0303L11.4697 12.5303C11.329 12.3897 11.25 12.1989 11.25 12V8C11.25 7.58579 11.5858 7.25 12 7.25Z"
+        fill="#1C274C" />
+    </symbol>
+
+  </svg>
 
 
   <header>
-<div class="flex ms-3">
-
-      <!-- Right Sidebar -->
-    <aside class="w-93 h-fit bg-white border-l border-gray-200 min-h-screen p-6">
-
-      <!-- Logo Box -->
-      <div class="h-20 scale-x-100">
-<svg class="w-full object-contain">
-  <use href="#digi-mag"></use>
-</svg>
-      </div>
-
-      <!-- Menu -->
-      <ul class="space-y-4 text-gray-600 text-sm">
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>📰</span>
-          <span>جدیدترین مطالب</span>
-        </li>
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>💻</span>
-          <span>تکنولوژی و کالای دیجیتال</span>
-        </li>
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>🎮</span>
-          <span>بازی و سرگرمی</span>
-        </li>
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>📚</span>
-          <span>هنر و کتاب</span>
-        </li>
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>👕</span>
-          <span>مد و سبک زندگی</span>
-        </li>
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>🏠</span>
-          <span>خانه و آشپزخانه</span>
-        </li>
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>📈</span>
-          <span>سرمایه‌گذاری</span>
-        </li>
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>🍔</span>
-          <span>اشپزی و تغذیه</span>
-        </li>
-
-        <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
-          <span>📍</span>
-          <span>فروشگاه اینترنتی دیجیکالا</span>
-        </li>
-
-      </ul>
-
-    </aside>
-
-    <!-- Hot Tags Section -->
-    <div class="w-full bg-gray-100 py-4">
-      <div class="max-w-6xl mx-auto flex items-center justify-between px-4">
+    <div class="flex flex-row-reverse">
+      <!-- Hot Tags Section -->
+      <div class="w-full bg-gray-100 py-4">
+        <div class="max-w-6xl mx-auto flex items-center justify-between px-4">
 
 
 
-        <!-- Hashtags -->
-        هشتگ های داغ‌:
-        <div class="flex gap-6 text-sm text-gray-600 font-medium bg-gray-200 p-3 border-r-4 border-l-4 rounded-2xl me-50">
-          <a href="#" class="hover:text-blue-600 transition">#سینمای_جهان</a>
-          <a href="#" class="hover:text-blue-600 transition">#سامسونگ</a>
-          <a href="#" class="hover:text-blue-600 transition">#گوگل</a>
-          <a href="#" class="hover:text-blue-600 transition">#چی_تماشا_کنیم؟</a>
-          <a href="#" class="hover:text-blue-600 transition">#S26_گلکسی</a>
+          <!-- Hashtags -->
+          هشتگ های داغ‌:
+          <div
+            class="flex gap-6 text-sm text-gray-600 font-medium bg-gray-200 p-3 border-r-4 border-l-4 rounded-2xl me-50">
+            <a href="#" class="hover:text-blue-600 transition">#سینمای_جهان</a>
+            <a href="#" class="hover:text-blue-600 transition">#سامسونگ</a>
+            <a href="#" class="hover:text-blue-600 transition">#گوگل</a>
+            <a href="#" class="hover:text-blue-600 transition">#چی_تماشا_کنیم؟</a>
+            <a href="#" class="hover:text-blue-600 transition">#S26_گلکسی</a>
+          </div>
+
+          <!-- Search Icon -->
+          <svg class="w-10 h-8 fill-taupe-50 me-20 hover: cursor-pointer">
+            <use href="#search"></use>
+          </svg>
         </div>
+      </div>
+      <!-- Right Sidebar -->
+      <div class="relative">
+        <aside class="w-74 h-full bg-white border-l border-gray-200 min-h-screen p-6">
 
-        <!-- Search Icon -->
-        <svg class="w-10 h-8 fill-taupe-50 me-20 hover: cursor-pointer">
-          <use href="#search"></use>
-        </svg>
+          <!-- Logo Box -->
+          <div class="h-14 scale-x-100">
+            <svg class="w-full object-contain">
+              <use href="#digi-mag"></use>
+            </svg>
+          </div>
+
+          <!-- Menu -->
+          <ul class="space-y-3 text-gray-600 text-sm">
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>📰</span>
+              <span>جدیدترین مطالب</span>
+            </li>
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>💻</span>
+              <span>تکنولوژی و کالای دیجیتال</span>
+            </li>
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>🎮</span>
+              <span>بازی و سرگرمی</span>
+            </li>
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>📚</span>
+              <span>هنر و کتاب</span>
+            </li>
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>👕</span>
+              <span>مد و سبک زندگی</span>
+            </li>
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>🏠</span>
+              <span>خانه و آشپزخانه</span>
+            </li>
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>📈</span>
+              <span>سرمایه‌گذاری</span>
+            </li>
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>🍔</span>
+              <span>اشپزی و تغذیه</span>
+            </li>
+
+            <li class="flex items-center justify-between hover:text-sky-600 cursor-pointer transition">
+              <span>📍</span>
+              <span>فروشگاه اینترنتی دیجیکالا</span>
+            </li>
+
+          </ul>
+
+        </aside>
+
+
+
+  </header>
+  <!-- <main> -->
+  <div class="w-225 h-32.5 absolute top-20 left-35">
+    <img src="./1536-195.W.webp" alt="" class="">
+  </div>
+  </div>
+  </div>
+  <div class="trump">
+    <div class="roost w-125 h-109.75 absolute top-55 right-78">
+      <img src="./woman-with-face-mask.webp"
+        class="shadow-[0_20px_50px_rgba(0,0,0,1)] rounded-lg object-cover overflow-hidden" alt="">
+      <span class="absolute bottom-32 right-0 ms-3">درمان سریع خشکی پوست و صورت</span>
+    </div>
+    <div class="chap">
+      <div class="qw1 w-60 h-52.75 absolute top-55 left-6">
+        <img src="./trump.webp" class="shadow-[0_20px_50px_rgba(0,0,0,1)] rounded-lg" alt="">
+      </div>
+      <div class="qw2 w-60 h-52.75 absolute top-55 left-71">
+        <img src="./trump.webp" class="shadow-[0_20px_50px_rgba(0,0,0,1)] rounded-lg" alt="">
+      </div>
+      <div class="qw3 w-60 h-52.75 absolute top-96 left-6">
+        <img src="./trump.webp" class="shadow-[0_20px_50px_rgba(0,0,0,1)] rounded-lg" alt="">
+      </div>
+      <div class="qw4 w-60 h-52.75 absolute top-96 left-71">
+        <img src="./trump.webp" class="shadow-[0_20px_50px_rgba(0,0,0,1)] rounded-lg" alt="">
       </div>
     </div>
+  </div>
+  <div class="blackgommon w-51.25 transform relative">
+    <img src="./game-280-230-copy-1.webp" class="absolute right-18 bottom-18 object-cover overflow-hidden rounded-lg"
+      alt="">
+  </div>
 
+  <div class="flex items-center gap-2 w-9/10 ms-12 my-4">
+    <span class="font-bold text-gray-900 text-base whitespace-nowrap">منتخب </span>
+    <span class="text-gray-700"> سردبیر</span>
+    <div class="h-0.5 bg-gray-400 flex-1"></div>
+    <div class="block px-4 py-2.5 rounded text-sm whitespace-nowrap border border-gray-400 text-gray-500 hover:cursor-pointer">
+      مشاهده عناوین بیشتر
+    </div>
+  </div>
 
-</div>
-  </header>
+  <!-- </main> -->
+  <!-- Swiper -->
+  <div class="swiperrr">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
 
+        <div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+<div class="swiper-slide">
+          <div class="bg-neutral-primary-soft block max-w-sm shadow-[0_25px_50px_10px_rgba(0,0,0,1)] rounded-lg ms-6">
+            <a href="#">
+              <img class="rounded-t-2xl" src="./Will_Bitcoin_prices_rebound.original_resized-284x180.webp"
+                class="w-65 h-39 rounded-xs" alt="" />
+            </a>
+            <a href="#">
+              <p class="ms-2 mt-2 font-semibold tracking-tight">سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد.</p>
+            </a>
+            <div class="item-details flex ms-2">
+              <a href="#"
+                class="inline-flex mt-2 mb-2 items-center text-body bg-neutral-secondary-medium box-border border rounded-2xl border-default-medium hover:bg-blue-600-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 text-sm px-4 py-2.5 focus:outline-none hover:cursor-pointer">
+                بیشتر بدانیم ...
+                <svg class="w-5 h-5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 12H5m14 0-4 4m4-4-4-4" />
+                </svg>
+              </a>
+              <div class="last-detail flex flex-nowrap ms-7 mt-2 text-sm">
+                <div>
+                  <svg class="w-6.5 h-7.75 mt-2 mx-1">
+                    <use href="#clock"></use>
+                  </svg>
+                </div>
+                <div>
+                  <p class="mt-2">۱۷ بهمن ۱۴۰۴</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>>
+      </div>
+      <div class="swiper-pagination mt-5"></div>
+    </div>
+  </div>
+  </div>
 
   <script src="./node_modules/flowbite/dist/flowbite.min.js"></script>
+  <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+  <script src="./src/myswiper.js"></script>
 </body>
 
 </html>
